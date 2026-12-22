@@ -11,6 +11,8 @@ export default function Hero() {
 
         <h1>Everyday things.<br /><span>Extraordinary</span> living.</h1>
         <p>Thoughtful finds for the way you live. Discover little upgrades that make every day feel a bit more like yours.</p>
+        <h2>Good Food. Great Moments.</h2>\n\n<p>\n Discover delicious meals and enjoy\n
+your favorite food with Flavora.\n</p>
         <a className="button button-dark hero-button" href="#products">
           Explore the collection
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
